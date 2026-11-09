@@ -37,13 +37,14 @@
          background: linear-gradient(90deg, var(--title-a), var(--title-b)); color: var(--hi); font: bold 11px Tahoma, Verdana, sans-serif; }
   .bar h1 { font-size: 11px; font-weight: bold; }
   .ctl { display: flex; gap: 2px; }
-  .ctl span { width: 16px; height: 14px; display: grid; place-items: center; background: var(--chrome); color: var(--ink);
+  .ctl > * { width: 16px; height: 14px; display: grid; place-items: center; background: var(--chrome); color: var(--ink);
               font: bold 9px/1 Tahoma, sans-serif; box-shadow: inset -1px -1px #404040, inset 1px 1px var(--hi), inset -2px -2px var(--lo); }
-  .ctl span:last-child { margin-left: 2px; }
+  .ctl button { margin-left: 2px; border: 0; padding: 0; cursor: pointer; }
+  .ctl button:active { box-shadow: inset 1px 1px #404040, inset -1px -1px var(--hi); }
   .sunken { background: var(--paper); box-shadow: inset 1px 1px var(--lo), inset -1px -1px var(--hi), inset 2px 2px #404040, inset -2px -2px var(--chrome); }
 
   .ticker { overflow: hidden; white-space: nowrap; margin: 3px 0; padding: 3px 4px; font-size: 11px; }
-  .ticker span { display: inline-block; padding-left: 100%; animation: crawl 70s linear -7s infinite; }
+  .ticker span { display: inline-block; padding-left: 100%; animation: crawl 27s linear -7s infinite; }
   @keyframes crawl { to { transform: translateX(-100%); } }
   @media (prefers-reduced-motion: reduce) {
     .ticker span { animation: none; padding-left: 0; white-space: normal; }
@@ -68,6 +69,9 @@
   nav li::before { content: "› "; color: var(--orange); }
 
   .proj { margin-bottom: 10px; }
+  .proj summary { cursor: pointer; width: fit-content; color: var(--gray); }
+  .proj summary::marker { color: var(--orange); }
+  .proj details ul { margin: 2px 0 0; }
 
   .photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 10px; }
   .photos figure { margin: 0; }
@@ -102,11 +106,12 @@
 <div class="win">
   <div class="bar">
     <h1>garrett li - home</h1>
-    <div class="ctl" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+    <!-- browsers only let a page close a tab with no back history; otherwise go back instead -->
+    <div class="ctl"><span aria-hidden="true">_</span><span aria-hidden="true">□</span><button type="button" aria-label="Close tab" onclick="window.close(); history.back()">×</button></div>
   </div>
 
   <div class="ticker sunken" aria-label="what i'm up to">
-    <span>right now: mini-gap, a personal project to understand agentic robotics &nbsp;·&nbsp; planted fault bench, dark gene bench, and neuro agent bench &nbsp;·&nbsp; developing efishency &nbsp;·&nbsp; self-studying ml/rl </span>
+    <span>right now: working on mini-gap, a personal project to understand agentic robotics &nbsp;·&nbsp; frontier model benchmarks &nbsp;·&nbsp; developing efishency &nbsp;·&nbsp; self-studying neural networks </span>
   </div>
 
   <div class="doc sunken">
@@ -145,15 +150,24 @@
         <p><b>the poldrack lab</b>, student researcher. contributing to the lab's benchmark of autonomous AI research agents on long-horizon neuroimaging analyses.</p>
 
         <h2 id="projects">projects</h2>
+        <div class="proj"><b>agent benchmarks</b><br>three benchmarks of ai research agents doing real scientific data analysis.
+          <details>
+            <summary>see each one</summary>
+            <ul>
+              <li><a href="https://github.com/garrettlii/planted-fault-bench">planted fault</a>: do agents catch methodology errors planted in real fMRI data?</li>
+              <li><a href="https://github.com/garrettlii/dark-gene-bench">dark gene</a>: does an agent's skill with data depend on how much has been written about the gene?</li>
+              <li><a href="https://github.com/garrettlii/neuro-agent-bench">neuro agent</a>: can general llm agents analyze neuroscience data as well as task-specific trained models?</li>
+            </ul>
+          </details>
+        </div>
         <div class="proj"><b><a href="https://github.com/garrettlii/asl-recognizer">asl fingerspelling recognizer</a></b><br>a real-time webcam app that reads ASL letters, digits, and hand gestures. 93.7% on 24 static letters, trained on 250k+ samples.</div>
         <div class="proj"><b><a href="https://chromewebstore.google.com/detail/efishency-a-little-aquari/ajandjmaehjcomhkgopihjfpmahjfabc">efishency</a></b><br>a little aquarium for your attention: a focus extension that runs llama on your own laptop to decide what's a distraction.</div>
-        <div class="proj"><b><a href="https://github.com/garrettlii/planted-fault-bench">planted fault benchmark</a></b><br>neuroimaging tasks for frontier agents.</div>
         <div class="proj"><b><a href="https://github.com/garrettlii/baseball-simulator">batted ball simulator</a></b><br>MATLAB physics of a baseball in flight, with drag fit to 10.3k+ MLB batted balls.</div>
 
         <h2 id="interests">interests</h2>
         <ul>
-          <li>robotics</li>
-          <li>baseball. talk to me about all things sports</li>
+          <li>robotics!</li>
+          <li>baseball, and every other sport</li>
           <li>writing short stories</li>
           <li>gym-ing</li>
         </ul>
