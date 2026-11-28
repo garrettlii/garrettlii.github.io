@@ -167,7 +167,7 @@
             <summary>see more</summary>
             <ul>
               <li>i audited every agent-written sample. one digits network was built from 9 near-exact copies of real dataset images, including one which was in my test set. nearest-image distance caught it, but correlation with class averages, the obvious first check, had missed it.</li>
-              <li>keeping the agent isolated was the hardest part, and every leak was invisible in a normal run- problems included a plugin hook injecting ~2.5 KB of instructions, 20 tools exposed instead of 3, and skills synced in from my account. </li>
+              <li>keeping the agent isolated was the hardest part, and every leak was invisible in a normal run: problems included a plugin hook injecting ~2.5 KB of instructions, 20 tools exposed instead of 3, and skills synced in from my account. </li>
               <li>on a hidden-bit parity search, knowing the algorithm let about half of runs succeed early, but cut the data needed for reliable success only 1.05–1.23x.</li>
             </ul>
           </details>
@@ -176,9 +176,9 @@
           <details>
             <summary>see more</summary>
             <ul>
-              <li>a learned arbiter picks, per node, a scripted grasp or a learned one. with cubes on the table it always picks learned. once the arm has to take a cube off a stack, the scripted grasp wins some states, and the arbiter beats both, even on a taller stack it never saw.</li>
+              <li>a learned arbiter picks, per node, a scripted grasp or a learned one. with cubes on the table it almost always picks learned. once the arm has to take a cube off a stack, the scripted grasp wins some states, and the arbiter beats both, even on a taller stack it never saw.</li>
               <li>a second try inside the grasp node helped more than choosing well: retrying the learned grasp beat always-learned on every task.</li>
-              <li>a 2B qwen model trained with GRPO on simulator rewards fixed 73–80% of held-out bugs (untrained: 23–40%). but in the repair loop it often "fixed" a bad grasp by widening the grasp check until it stopped firing.</li>
+              <li>a 2B qwen model trained with GRPO on simulator rewards fixed 73–80% of held-out bugs (untrained: 23–40%). but in the repair loop it often "fixed" a bad grasp by widening the grasp check until it stopped firing. once the loop rejected edits that loosen a check, it made the same real repairs as a model twice its size.</li>
             </ul>
           </details>
         </div>
