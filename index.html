@@ -24,6 +24,9 @@
   a { color: var(--ink); text-underline-offset: 2px; }
   a:hover { color: var(--orange); }
   a:focus-visible { outline: 1px dotted var(--ink); outline-offset: 2px; }
+  /* pixel cursors, win2000 style */
+  html { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='19' shape-rendering='crispEdges'%3E%3Cpath fill='white' d='M1 2h1v1h-1zM1 3h2v1h-2zM1 4h3v1h-3zM1 5h4v1h-4zM1 6h5v1h-5zM1 7h6v1h-6zM1 8h7v1h-7zM1 9h8v1h-8zM1 10h9v1h-9zM1 11h6v1h-6zM1 12h3v1h-3zM5 12h2v1h-2zM1 13h2v1h-2zM5 13h2v1h-2zM1 14h1v1h-1zM6 14h2v1h-2zM6 15h2v1h-2zM7 16h2v1h-2zM7 17h2v1h-2z'/%3E%3Cpath fill='black' d='M0 0h1v1h-1zM0 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1zM0 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM0 9h1v1h-1zM9 9h1v1h-1zM0 10h1v1h-1zM10 10h1v1h-1zM0 11h1v1h-1zM7 11h5v1h-5zM0 12h1v1h-1zM4 12h1v1h-1zM7 12h1v1h-1zM0 13h1v1h-1zM3 13h2v1h-2zM7 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM0 15h2v1h-2zM5 15h1v1h-1zM8 15h1v1h-1zM0 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM6 17h1v1h-1zM9 17h1v1h-1zM7 18h2v1h-2z'/%3E%3C/svg%3E") 0 0, default; }
+  a, button, summary { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='19' shape-rendering='crispEdges'%3E%3Cpath fill='white' d='M5 1h2v1h-2zM5 2h2v1h-2zM5 3h2v1h-2zM5 4h2v1h-2zM5 5h2v1h-2zM5 6h2v1h-2zM8 6h2v1h-2zM5 7h2v1h-2zM8 7h2v1h-2zM11 7h2v1h-2zM5 8h2v1h-2zM8 8h2v1h-2zM11 8h2v1h-2zM14 8h2v1h-2zM1 9h2v1h-2zM5 9h2v1h-2zM8 9h2v1h-2zM11 9h2v1h-2zM14 9h2v1h-2zM1 10h3v1h-3zM5 10h11v1h-11zM2 11h14v1h-14zM3 12h13v1h-13zM3 13h13v1h-13zM4 14h11v1h-11zM4 15h11v1h-11zM5 16h9v1h-9zM5 17h9v1h-9z'/%3E%3Cpath fill='black' d='M5 0h2v1h-2zM4 1h1v1h-1zM7 1h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM4 3h1v1h-1zM7 3h1v1h-1zM4 4h1v1h-1zM7 4h1v1h-1zM4 5h1v1h-1zM7 5h3v1h-3zM4 6h1v1h-1zM7 6h1v1h-1zM10 6h3v1h-3zM4 7h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM13 7h3v1h-3zM1 8h2v1h-2zM4 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM13 8h1v1h-1zM16 8h1v1h-1zM0 9h1v1h-1zM3 9h2v1h-2zM7 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM0 10h1v1h-1zM4 10h1v1h-1zM16 10h1v1h-1zM1 11h1v1h-1zM16 11h1v1h-1zM2 12h1v1h-1zM16 12h1v1h-1zM2 13h1v1h-1zM16 13h1v1h-1zM3 14h1v1h-1zM15 14h1v1h-1zM3 15h1v1h-1zM15 15h1v1h-1zM4 16h1v1h-1zM14 16h1v1h-1zM4 17h1v1h-1zM14 17h1v1h-1zM4 18h11v1h-11z'/%3E%3C/svg%3E") 5 0, pointer; }
   h1, h2 { margin: 0; }
   h2 { font-size: 13px; margin: 22px 0 8px; padding-bottom: 2px; border-bottom: 1px solid var(--ink); }
   p, ul { margin: 0 0 10px; }
@@ -39,11 +42,11 @@
   .ctl { display: flex; gap: 2px; }
   .ctl > * { width: 16px; height: 14px; display: grid; place-items: center; background: var(--chrome); color: var(--ink);
               font: bold 9px/1 Tahoma, sans-serif; box-shadow: inset -1px -1px #404040, inset 1px 1px var(--hi), inset -2px -2px var(--lo); }
-  .ctl button { margin-left: 2px; border: 0; padding: 0; cursor: pointer; }
+  .ctl button { margin-left: 2px; border: 0; padding: 0; }
   .ctl button:active { box-shadow: inset 1px 1px #404040, inset -1px -1px var(--hi); }
   .sunken { background: var(--paper); box-shadow: inset 1px 1px var(--lo), inset -1px -1px var(--hi), inset 2px 2px #404040, inset -2px -2px var(--chrome); }
 
-  .ticker { overflow: hidden; white-space: nowrap; margin: 3px 0; padding: 3px 4px; font-size: 11px; }
+  .ticker { flex-shrink: 0; /* overflow:hidden lets it shrink in the pinned desktop window */ overflow: hidden; white-space: nowrap; margin: 3px 0; padding: 3px 4px; font-size: 11px; }
   .ticker span { display: inline-block; padding-left: 100%; animation: crawl 27s linear -7s infinite; }
   @keyframes crawl { to { transform: translateX(-100%); } }
   @media (prefers-reduced-motion: reduce) {
@@ -69,7 +72,7 @@
   nav li::before { content: "› "; color: var(--orange); }
 
   .proj { margin-bottom: 10px; }
-  .proj summary { cursor: pointer; width: fit-content; color: var(--gray); }
+  .proj summary { width: fit-content; color: var(--gray); }
   .proj summary::marker { color: var(--orange); }
   .proj details ul { margin: 2px 0 0; }
 
@@ -92,6 +95,14 @@
   .status div { padding: 1px 6px; box-shadow: inset 1px 1px var(--lo), inset -1px -1px var(--hi); }
   .status div:first-child { flex: 1; }
 
+  /* desktop: the window is pinned so the page never scrolls; its document area does (72px = top/bottom gap + window frame) */
+  @media (pointer: fine) and (min-width: 900px) {
+    html { overscroll-behavior: none; } /* no macOS rubber-band bounce on the background */
+    .win { position: fixed; top: 32px; left: 16px; right: 16px; display: flex; flex-direction: column; max-height: calc(100vh - 72px); }
+    .doc { overflow: auto; min-height: 0; }
+    .bar { user-select: none; }
+  }
+
   @media (max-width: 620px) {
     body { padding: 12px; }
     .cols { flex-direction: column; }
@@ -111,13 +122,13 @@
   </div>
 
   <div class="ticker sunken" aria-label="what i'm up to">
-    <span>right now: working on mini-gap, a personal project to understand agentic robotics &nbsp;·&nbsp; frontier model benchmarks &nbsp;·&nbsp; developing efishency &nbsp;·&nbsp; self-studying neural networks </span>
+    <span>right now: robots for medicine &nbsp;·&nbsp; learning fk/ik &nbsp;·&nbsp; developing efishency &nbsp;·&nbsp; self-studying neural networks &nbsp;·&nbsp; ai safety</span>
   </div>
 
   <div class="doc sunken">
     <div class="intro">
       <div class="name">garrett li</div>
-      <p>i work on ai benchmarking at stanford.</p>
+      <p>i work on robotics at stanford.</p>
     </div>
 
     <div class="cols">
@@ -147,12 +158,33 @@
 
       <main>
         <h2 id="now">now</h2>
-        <p><b>the poldrack lab</b>, student researcher. contributing to the lab's benchmark of autonomous AI research agents on long-horizon neuroimaging analyses.</p>
+        <p><b><a href="https://charm.stanford.edu">the charm lab</a></b>, researcher. working with shujiro shobayashi in prof. allison okamura's lab on soft-bodied robots for medical applications.</p>
+        <p>before that: <b>the poldrack lab</b> (oct–nov 2026), where i contributed to the lab's benchmark of autonomous AI research agents on long-horizon neuroimaging analyses.</p>
 
         <h2 id="projects">projects</h2>
+        <div class="proj"><b><a href="https://github.com/garrettlii/written-init">agent-written networks</a></b><br>how much training data is a network worth when claude writes its weights from a task description alone? on 3 of 4 toy tasks the written network was right before any training, worth 256 to 4,096+ examples. but on handwritten digits it saved at most 1.33x, an advantage gone by ~256 examples.
+          <details>
+            <summary>see more</summary>
+            <ul>
+              <li>i audited every agent-written sample. one digits network was built from 9 near-exact copies of real dataset images, including one which was in my test set. nearest-image distance caught it, but correlation with class averages, the obvious first check, had missed it.</li>
+              <li>keeping the agent isolated was the hardest part, and every leak was invisible in a normal run- problems included a plugin hook injecting ~2.5 KB of instructions, 20 tools exposed instead of 3, and skills synced in from my account. </li>
+              <li>on a hidden-bit parity search, knowing the algorithm let about half of runs succeed early, but cut the data needed for reliable success only 1.05–1.23x.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="proj"><b><a href="https://github.com/garrettlii/mini-gap">mini-gap</a></b><br>a laptop-scale robot arm in mujoco: small local llms write policies as graphs of skills, rehearse them in simulation, and repair the node that failed.
+          <details>
+            <summary>see more</summary>
+            <ul>
+              <li>a learned arbiter picks, per node, a scripted grasp or a learned one. with cubes on the table it always picks learned. once the arm has to take a cube off a stack, the scripted grasp wins some states, and the arbiter beats both, even on a taller stack it never saw.</li>
+              <li>a second try inside the grasp node helped more than choosing well: retrying the learned grasp beat always-learned on every task.</li>
+              <li>a 2B qwen model trained with GRPO on simulator rewards fixed 73–80% of held-out bugs (untrained: 23–40%). but in the repair loop it often "fixed" a bad grasp by widening the grasp check until it stopped firing.</li>
+            </ul>
+          </details>
+        </div>
         <div class="proj"><b>agent benchmarks</b><br>three benchmarks of ai research agents doing real scientific data analysis.
           <details>
-            <summary>see each one</summary>
+            <summary>see more</summary>
             <ul>
               <li><a href="https://github.com/garrettlii/planted-fault-bench">planted fault</a>: do agents catch methodology errors planted in real fMRI data?</li>
               <li><a href="https://github.com/garrettlii/dark-gene-bench">dark gene</a>: does an agent's skill with data depend on how much has been written about the gene?</li>
@@ -195,7 +227,7 @@
         </ul>
 
         <h2 id="elsewhere">elsewhere</h2>
-        <p><a href="mailto:garrettl@stanford.edu">email me</a> · <a href="https://github.com/garrettlii">github</a> · <a href="https://linkedin.com/in/garrettli">linkedin</a></p>
+        <p><a href="mailto:garrettli@stanford.edu">email me</a> · <a href="https://github.com/garrettlii">github</a> · <a href="https://linkedin.com/in/garrettli">linkedin</a> · <a href="resume/">resume</a></p>
 
         <div class="buttons" aria-label="Badges">
           <span class="b88 o">made in<br>kansas</span>
@@ -207,9 +239,29 @@
 
   <div class="status">
     <div>done</div>
-    <div>last updated nov 7, 2026</div>
+    <div>last updated nov 28, 2026</div>
     <div>best viewed at 800×600</div>
   </div>
 </div>
+<script>
+  // drag the window by its title bar, only on mouse screens with room to move it
+  const win = document.querySelector('.win'), bar = win.querySelector('.bar');
+  let x = 0, y = 0;
+  bar.addEventListener('pointerdown', e => {
+    if (e.button || e.target.closest('button') || !matchMedia('(pointer: fine) and (min-width: 900px)').matches) return;
+    const r = win.getBoundingClientRect(), sx = e.clientX - x, sy = e.clientY - y;
+    // keep the window inside the screen width, and the title bar on screen vertically
+    const minX = x - r.left, maxX = x + document.documentElement.clientWidth - r.right,
+          minY = y - r.top, maxY = y + document.documentElement.clientHeight - bar.getBoundingClientRect().bottom;
+    bar.setPointerCapture(e.pointerId);
+    bar.onpointermove = m => {
+      x = Math.min(maxX, Math.max(minX, m.clientX - sx));
+      y = Math.min(maxY, Math.max(minY, m.clientY - sy));
+      win.style.transform = `translate(${x}px, ${y}px)`;
+    };
+  });
+  bar.onlostpointercapture = () => bar.onpointermove = null;
+  addEventListener('resize', () => { x = y = 0; win.style.transform = ''; });
+</script>
 </body>
 </html>
